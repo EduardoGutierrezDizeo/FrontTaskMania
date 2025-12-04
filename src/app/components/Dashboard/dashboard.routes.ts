@@ -25,7 +25,23 @@ export default [
         path: 'tasks/:id',
         loadComponent: () =>
           import('./form-task/form-task.component').then((m) => m.FormTaskComponent)
-      }
+      },
+      {
+        path: 'users',
+        loadComponent: () =>
+          import('./table-user/table-user.component').then((m) => m.TableUserComponent)
+      },
+      {
+        path: 'users/new',
+        loadComponent: () =>
+          import('./form-user/form-user.component').then((m) => m.FormUserComponent)
+      },
+      {
+        path: 'users/:id',
+        loadComponent: () =>
+          import('./form-user/form-user.component').then((m) => m.FormUserComponent)
+      },
+
     ]
   }
 ] as Routes;

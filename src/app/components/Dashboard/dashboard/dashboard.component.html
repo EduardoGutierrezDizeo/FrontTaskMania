@@ -9,11 +9,17 @@
 
     <!-- Navegación -->
     <nav class="flex-1 p-4 space-y-3">
-      <a routerLink="/dashboard/tasks" class="block px-3 py-2 rounded-lg bg-[#7B337E] hover:bg-[#6667AB] transition">Tareas</a>
-      <a href="#" class="block px-3 py-2 rounded-lg hover:bg-[#6667AB] transition">Configuración</a>
+      <a routerLink="/dashboard/tasks" class="block px-3 py-2 rounded-lg bg-[#7B337E] hover:bg-[#6667AB] transition">
+        Tareas
+      </a>
+      <a routerLink="/dashboard/users" class="block px-3 py-2 rounded-lg bg-[#7B337E] hover:bg-[#6667AB] transition">
+        Usuarios
+      </a>
+      <a href="#" class="block px-3 py-2 rounded-lg hover:bg-[#6667AB] transition">
+        Configuración
+      </a>
     </nav>
 
-    <!-- Botón de cerrar sesión -->
     <!-- Botón de cerrar sesión -->
     <div class="p-4">
       <button 
@@ -22,44 +28,11 @@
         Cerrar sesión
       </button>
     </div>
-
   </aside>
 
   <!-- Contenido principal -->
   <main class="flex-1 p-8 overflow-y-auto">
-    <h1 class="text-3xl font-bold text-[#210635] mb-6">Tareas</h1>
-
+    <!-- Aquí se muestra el título según la ruta -->
     <router-outlet></router-outlet>
-
-    <section class="min-h-screen bg-[#1a0b2e] flex flex-col items-center justify-center p-8">
-        <h1 class="text-4xl font-bold text-[#c084fc] mb-6">Usuarios Registrados</h1>
-
-        <div class="bg-[#2b1b47] shadow-xl rounded-3xl p-6 w-[90%] max-w-4xl border border-[#c084fc]/30">
-          <app-user-list></app-user-list>
-        </div>
-    </section>
-
-
-
-
-
-    <!-- Tarjetas 
-    <div class="grid grid-cols-3 gap-6">
-      <div class="bg-[#7B337E] text-white p-6 rounded-2xl shadow hover:scale-105 transition-transform">
-        <h3 class="text-lg font-semibold">Tareas pendientes</h3>
-        <p class="text-3xl font-bold mt-2">5</p>
-      </div>
-
-      <div class="bg-[#6667AB] text-white p-6 rounded-2xl shadow hover:scale-105 transition-transform">
-        <h3 class="text-lg font-semibold">Completadas</h3>
-        <p class="text-3xl font-bold mt-2">12</p>
-      </div>
-
-      <div class="bg-[#210635] text-white p-6 rounded-2xl shadow hover:scale-105 transition-transform">
-        <h3 class="text-lg font-semibold">Proyectos activos</h3>
-        <p class="text-3xl font-bold mt-2">3</p>
-      </div>
-    </div>
-    -->
   </main>
 </section>
